@@ -31,37 +31,31 @@ Developed an interactive, multi-page dashboard to analyze retail sales and profi
 
 **Project Folder:** `Retail-Sales-Analytics-Business-Insights`
 
-[View Repository](./Retail-Sales-Analytics-Business-Insights)
+[View Project](./Retail-Sales-Analytics-Business-Insights)
 
-2. Titanic Survival Prediction
+### 2. Titanic Survival Prediction
 
-Status: Completed
+**Status:** Completed
 
-Technologies: Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Machine Learning
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Machine Learning
 
 Developed a machine learning project to analyze Titanic passenger data and predict survival outcomes based on passenger characteristics.
 
-Key Features:
+**Key Features:**
+- Performed data cleaning and preprocessing, including handling missing values and encoding categorical variables.
+- Conducted Exploratory Data Analysis (EDA) using data visualizations.
+- Analyzed survival patterns based on passenger class, gender, age, fare, and family size.
+- Implemented and compared five machine learning algorithms: Logistic Regression, Decision Tree, Random Forest, Support Vector Machine (SVM), and K-Nearest Neighbors (KNN).
+- Evaluated model performance using 5-fold cross-validation, accuracy scores, and ROC-AUC analysis.
+- Identified important features influencing survival predictions.
 
-Performed data cleaning and preprocessing, including handling missing values and encoding categorical variables.
+**Best Performing Model:** Random Forest Classifier
 
-Conducted Exploratory Data Analysis (EDA) using visualizations.
+**Mean Cross-Validation Accuracy:** 82.72%
 
-Analyzed survival patterns based on passenger class, gender, age, fare, and family size.
+**Project Folder:** `Titanic-Survival-Prediction`
 
-Implemented and compared five machine learning algorithms: Logistic Regression, Decision Tree, Random Forest, Support Vector Machine (SVM), and K-Nearest Neighbors (KNN).
-
-Evaluated model performance using cross-validation, accuracy scores, and ROC curves.
-
-Identified important features influencing survival predictions.
-
-Best Model: Random Forest Classifier
-
-Model Accuracy: 81.47% (mean cross-validation accuracy)
-
-Project Folder: Titanic-Survival-Prediction
-
-View Repository
+[View Project](./Titanic-Survival-Prediction)
 
 ## About This Repository
 
@@ -69,4 +63,4 @@ This repository showcases my data analytics learning journey and practical proje
 
 I will continue expanding my portfolio by developing projects, strengthening my technical skills, and exploring new data analytics tools and techniques.
 
-Thank you for visiting my portfolio!
+**Thank you for visiting my portfolio!**

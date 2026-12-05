@@ -33,6 +33,36 @@ Developed an interactive, multi-page dashboard to analyze retail sales and profi
 
 [View Repository](./Retail-Sales-Analytics-Business-Insights)
 
+2. Titanic Survival Prediction
+
+Status: Completed
+
+Technologies: Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Machine Learning
+
+Developed a machine learning project to analyze Titanic passenger data and predict survival outcomes based on passenger characteristics.
+
+Key Features:
+
+Performed data cleaning and preprocessing, including handling missing values and encoding categorical variables.
+
+Conducted Exploratory Data Analysis (EDA) using visualizations.
+
+Analyzed survival patterns based on passenger class, gender, age, fare, and family size.
+
+Implemented and compared five machine learning algorithms: Logistic Regression, Decision Tree, Random Forest, Support Vector Machine (SVM), and K-Nearest Neighbors (KNN).
+
+Evaluated model performance using cross-validation, accuracy scores, and ROC curves.
+
+Identified important features influencing survival predictions.
+
+Best Model: Random Forest Classifier
+
+Model Accuracy: 81.47% (mean cross-validation accuracy)
+
+Project Folder: Titanic-Survival-Prediction
+
+View Repository
+
 ## About This Repository
 
 This repository showcases my data analytics learning journey and practical projects. Each project is organized in its own folder with relevant code, datasets, documentation, and instructions where applicable.

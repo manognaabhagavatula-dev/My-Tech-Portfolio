@@ -10,15 +10,15 @@ This repository showcases my technical skills, project implementations, and cont
 
 ## 🛠️ Technical Skills
 
-| Category                  | Skills & Technologies                                         |
-| :------------------------ | :------------------------------------------------------------ |
-| **Programming**           | Python, SQL, MySQL                                            |
-| **Data Analysis**         | Pandas, NumPy, Data Cleaning, Exploratory Data Analysis (EDA) |
-| **Data Visualization**    | Matplotlib, Seaborn, Plotly, Power BI                         |
-| **Machine Learning**      | Scikit-learn, Classification Algorithms                       |
-| **AI & NLP**              | Artificial Intelligence, Natural Language Processing (NLP)    |
-| **Dashboard Development** | Streamlit                                                     |
-| **Tools**                 | Microsoft Excel, Git, GitHub                                  |
+| Category | Skills & Technologies |
+| :--- | :--- |
+| **Programming** | Python, SQL, MySQL |
+| **Data Analysis** | Pandas, NumPy, Data Cleaning, Exploratory Data Analysis (EDA) |
+| **Data Visualization** | Matplotlib, Seaborn, Plotly, Power BI |
+| **Machine Learning** | Scikit-learn, Classification Algorithms |
+| **AI & NLP** | Artificial Intelligence, Natural Language Processing (NLP) |
+| **Dashboard Development** | Streamlit |
+| **Tools** | Microsoft Excel, Git, GitHub |
 
 ---
 
@@ -49,7 +49,7 @@ Developed an interactive, multi-page dashboard to analyze retail sales and profi
 
 **Project Directory:** `Retail-Sales-Analytics-Business-Insights`
 
-🔗 [**Explore Project →**](./Retail-Sales-Analytics-Business-Insights)
+🔗 [**Explore Project →**](./Retail-Sales-Analytics-Business-Insights/)
 
 ---
 
@@ -79,7 +79,36 @@ Developed a machine learning classification project to analyze passenger surviva
 
 **Project Directory:** `Titanic-Survival-Prediction`
 
-🔗 [**Explore Project →**](./Titanic-Survival-Prediction)
+🔗 [**Explore Project →**](./Titanic-Survival-Prediction/)
+
+---
+
+### 03. Structured Data Extraction for Form Automation
+
+**Status:** Completed
+
+**Domain:** Natural Language Processing (NLP)
+
+**Technologies:** Python, spaCy, NLP, Regex, Pandas, Streamlit, MySQL
+
+**Project Overview**
+
+Developed an NLP-based application to extract structured information from unstructured text using spaCy Named Entity Recognition and Regular Expressions. The application identifies names and address-related entities, extracts phone numbers and email addresses, and stores the extracted information in a MySQL database through an interactive Streamlit interface.
+
+**Key Features**
+
+- **Named Entity Recognition:** Identified person names and location-related entities using spaCy.
+- **Phone Number Extraction:** Extracted phone numbers using Regular Expression patterns.
+- **Email Extraction:** Identified email addresses using Regex.
+- **Data Structuring:** Organized extracted information into structured fields.
+- **Duplicate Removal:** Removed repeated entities from extraction results.
+- **Email Validation:** Checked existing email records to prevent duplicate database entries.
+- **Database Integration:** Stored and retrieved extracted information using MySQL.
+- **Interactive Application:** Developed a Streamlit interface for text input, entity extraction, and database record display.
+
+**Project Directory:** `Structured-Data-Extraction-for-Form-Automation`
+
+🔗 [**Explore Project →**](./Structured-Data-Extraction-for-Form-Automation/)
 
 ---
 

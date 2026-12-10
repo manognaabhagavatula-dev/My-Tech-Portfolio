@@ -10,15 +10,15 @@ This repository showcases my technical skills, project implementations, and cont
 
 ## 🛠️ Technical Skills
 
-| Category | Skills & Technologies |
-|:---|:---|
-| **Programming** | Python, SQL, MySQL |
-| **Data Analysis** | Pandas, NumPy, Data Cleaning, Exploratory Data Analysis (EDA) |
-| **Data Visualization** | Matplotlib, Seaborn, Plotly, Power BI |
-| **Machine Learning** | Scikit-learn, Classification Algorithms |
-| **AI & NLP** | Artificial Intelligence, Natural Language Processing (NLP) |
-| **Dashboard Development** | Streamlit |
-| **Tools** | Microsoft Excel, Git, GitHub |
+| Category                  | Skills & Technologies                                         |
+| :------------------------ | :------------------------------------------------------------ |
+| **Programming**           | Python, SQL, MySQL                                            |
+| **Data Analysis**         | Pandas, NumPy, Data Cleaning, Exploratory Data Analysis (EDA) |
+| **Data Visualization**    | Matplotlib, Seaborn, Plotly, Power BI                         |
+| **Machine Learning**      | Scikit-learn, Classification Algorithms                       |
+| **AI & NLP**              | Artificial Intelligence, Natural Language Processing (NLP)    |
+| **Dashboard Development** | Streamlit                                                     |
+| **Tools**                 | Microsoft Excel, Git, GitHub                                  |
 
 ---
 
@@ -49,7 +49,8 @@ Developed an interactive, multi-page dashboard to analyze retail sales and profi
 
 **Project Directory:** `Retail-Sales-Analytics-Business-Insights`
 
-🔗 **[Explore Project →](./Retail-Sales-Analytics-Business-Insights)**
+🔗 [**Explore Project →**](./Retail-Sales-Analytics-Business-Insights)
+
 ---
 
 ### 02. Titanic Survival Prediction
@@ -78,7 +79,7 @@ Developed a machine learning classification project to analyze passenger surviva
 
 **Project Directory:** `Titanic-Survival-Prediction`
 
-🔗 **[Explore Project →](./Titanic-Survival-Prediction)**
+🔗 [**Explore Project →**](./Titanic-Survival-Prediction)
 
 ---
 
@@ -103,6 +104,4 @@ I believe in continuous learning, practical implementation, and improving my ski
 
 ---
 
-<p align="center">
-  <b>✨ Learn • Build • Explore • Improve ✨</b>
-</p>
+\<p align="center">   \<b>✨ Learn • Build • Explore • Improve ✨\</b> \</p>

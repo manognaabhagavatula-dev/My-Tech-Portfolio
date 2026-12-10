@@ -49,7 +49,43 @@ Developed an interactive, multi-page dashboard to analyze retail sales and profi
 
 **Project Directory:** `Retail-Sales-Analytics-Business-Insights`
 
-🔗 **[Explore Project →](./Retail-Sales-Analytics-Business-Insights)**
+🔗 **[Explore Project →](./Retail-Sales-Analytics-Business-Insights)
+**
+---
+
+02. Titanic Survival Prediction
+
+Status: Completed
+
+Domain: Machine Learning
+
+Technologies: Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+
+Project Overview
+
+Developed a machine learning classification project to analyze passenger survival patterns during the Titanic disaster. The project focuses on identifying the factors influencing survival and predicting passenger survival outcomes using historical passenger data.
+
+Key Features
+
+Data Cleaning & Preprocessing: Handled missing values, removed redundant columns, and transformed categorical variables.
+
+Exploratory Data Analysis: Analyzed survival patterns based on gender, age, passenger class, and family status.
+
+Feature Engineering: Created additional features such as Alone and Age Group.
+
+Model Development: Implemented and compared five classification algorithms: Logistic Regression, Decision Tree, Random Forest, SVM, and KNN.
+
+Model Evaluation: Applied 5-Fold Cross-Validation and compared model performance using accuracy scores and ROC-AUC analysis.
+
+Feature Importance: Identified important predictors influencing passenger survival using Random Forest.
+
+Prediction: Tested the trained model using sample passenger profiles to predict survival outcomes.
+
+Model Performance: Random Forest achieved 82.72% mean cross-validation accuracy, outperforming the other four classification models evaluated.
+
+Project Directory: Titanic-Survival-Prediction
+
+🔗 Explore Project →
 
 ---
 

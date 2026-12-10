@@ -1,6 +1,6 @@
 # 📊 My Tech Portfolio
 
-Welcome to my **My Tech Portfolio!**
+Welcome to my tech portfolio!
 
 I am a B.Sc. Computer Science graduate passionate about Data Analytics, Data Science, Machine Learning, and Artificial Intelligence. I enjoy exploring data, identifying patterns, solving problems, and developing practical solutions through hands-on projects.
 
@@ -71,13 +71,6 @@ This repository is a collection of my practical implementations, technical exper
 Each project is organized in its own directory with relevant source code, documentation, datasets, and setup instructions wherever applicable.
 
 I believe in continuous learning, practical implementation, and improving my skills by building real-world projects.
-
----
-
-## 📫 Connect With Me
-
-- **GitHub:** [My GitHub Profile](https://github.com/manognaabhagavatula-dev)
-- **LinkedIn:** Add your LinkedIn profile URL here.
 
 ---
 

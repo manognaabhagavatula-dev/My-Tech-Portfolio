@@ -49,8 +49,7 @@ Developed an interactive, multi-page dashboard to analyze retail sales and profi
 
 **Project Directory:** `Retail-Sales-Analytics-Business-Insights`
 
-🔗 **[Explore Project →](./Retail-Sales-Analytics-Business-Insights)
-**
+🔗 **[Explore Project →](./Retail-Sales-Analytics-Business-Insights)**
 ---
 
 ### 02. Titanic Survival Prediction

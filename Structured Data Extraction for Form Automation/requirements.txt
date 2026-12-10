@@ -1,6 +1,0 @@
-
-streamlit
-spacy
-pandas
-regex
-mysql-connector-python

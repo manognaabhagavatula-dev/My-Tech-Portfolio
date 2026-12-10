@@ -104,4 +104,6 @@ I believe in continuous learning, practical implementation, and improving my ski
 
 ---
 
-**✨ Learn • Build • Explore • Improve ✨**
+<p align="center">
+  <b>✨ Learn • Build • Explore • Improve ✨</b>
+</p>

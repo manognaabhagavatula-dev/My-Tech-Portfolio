@@ -25,3 +25,12 @@ Thumbs.db
 # Temporary files
 *.log
 *.tmp
+
+# Secret and credential files
+*api*key*.txt
+*password*.txt
+secrets/
+credentials/
+
+# Python environments
+.conda/

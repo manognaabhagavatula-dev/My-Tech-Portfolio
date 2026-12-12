@@ -72,7 +72,7 @@ def extract_entities(text):
         "Email": []
     }
 
-    # NLP entity extraction
+    # NLP entity extraction using spaCy
     doc = nlp(text)
 
     for ent in doc.ents:
@@ -83,12 +83,32 @@ def extract_entities(text):
         elif ent.label_ in ["GPE", "FAC"]:
             entities["Address"].append(ent.text)
 
+    # Regex fallback for person name extraction
+    # Supports common name introduction patterns
+
+    name_pattern = (
+        r"\b(?i:my name is|this is|i am|i'm|hello,?\s+i'm)"
+        r"\s+(?!(?i:from|based|living|located|currently|"
+        r"residing|working|studying|in)\b)"
+        r"([A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,2})\b"
+    )
+
+    names = re.findall(
+        name_pattern,
+        text
+    )
+
+    entities["Name"].extend(names)
+
     # Phone number extraction using Regex
     phone_pattern = (
         r"\b(\d{3}[-.\s]?\d{3}[-.\s]?\d{4}|\d{10})\b"
     )
 
-    phone_numbers = re.findall(phone_pattern, text)
+    phone_numbers = re.findall(
+        phone_pattern,
+        text
+    )
 
     entities["Phone Number"].extend(phone_numbers)
 
@@ -97,13 +117,19 @@ def extract_entities(text):
         r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"
     )
 
-    emails = re.findall(email_pattern, text)
+    emails = re.findall(
+        email_pattern,
+        text
+    )
 
     entities["Email"].extend(emails)
 
     # Remove duplicate entities while preserving order
     for key in entities:
-        entities[key] = list(dict.fromkeys(entities[key]))
+
+        entities[key] = list(
+            dict.fromkeys(entities[key])
+        )
 
     return entities
 
@@ -156,7 +182,11 @@ def save_to_database(data):
     email = ", ".join(emails)
 
     if not email:
-        st.warning("No email address found. Data not saved.")
+
+        st.warning(
+            "No email address found. Data not saved."
+        )
+
         return False
 
     try:
@@ -198,7 +228,9 @@ def save_to_database(data):
         if connection and connection.is_connected():
             connection.rollback()
 
-        st.error(f"Error saving to database: {e}")
+        st.error(
+            f"Error saving to database: {e}"
+        )
 
         return False
 
@@ -224,7 +256,9 @@ def load_from_database():
 
         connection = get_db_connection()
 
-        cursor = connection.cursor(dictionary=True)
+        cursor = connection.cursor(
+            dictionary=True
+        )
 
         sql = """
         SELECT *
@@ -242,7 +276,9 @@ def load_from_database():
 
     except (Error, ValueError) as e:
 
-        st.error(f"Error loading database: {e}")
+        st.error(
+            f"Error loading database: {e}"
+        )
 
         return None
 
@@ -261,7 +297,9 @@ def load_from_database():
 
 st.title("Structured Data Extraction")
 
-st.subheader("Automated Entity Recognition Using NLP")
+st.subheader(
+    "Automated Entity Recognition Using NLP"
+)
 
 st.write(
     "Enter unstructured text to extract "
@@ -291,11 +329,15 @@ if st.button("Extract Data", type="primary"):
 
         if save_to_database(extracted_data):
 
-            st.success("Data saved successfully!")
+            st.success(
+                "Data saved successfully!"
+            )
 
     else:
 
-        st.warning("Please enter unstructured text.")
+        st.warning(
+            "Please enter unstructured text."
+        )
 
 
 # ==========================================
@@ -326,4 +368,6 @@ if st.button("Show Database"):
 
         else:
 
-            st.info("No records available in the database.")
+            st.info(
+                "No records available in the database."
+            )

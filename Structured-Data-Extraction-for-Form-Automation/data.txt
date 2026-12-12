@@ -1,21 +1,40 @@
-"My name is Anjali Sharma. I reside in Delhi, India. You can reach me at anjali.sharma@email.com or by phone at 9876501234."
-"This is Vikram Patel. I'm from Ahmedabad, India. My email is vikram.patel@email.com, and my contact number is 8765432109."
-"I am Sneha Reddy, and I live in Hyderabad, India. My email address is sneha.reddy@email.com, and my phone number is 7654321098."
-"Hello, I'm Rajesh Kumar. I currently live in Kolkata, India. My email is rajesh.kumar@email.com, and my contact number is 6543210987."
-"My name is Deepa Singh. I'm based in Pune, India. My email is deepa.singh@email.com, and my phone number is 5432109876."
-"I am Karthik Menon, and I live in Kochi, India. My email address is karthik.menon@email.com, and my phone number is 4321098765."
-"This is Meera Nair. I'm from Jaipur, India. My email is meera.nair@email.com, and my contact number is 3210987654."
-"I am Arjun Rao, and I live in Chandigarh, India. My email address is arjun.rao@email.com, and my phone number is 2109876543."
-"Hello, I'm Priya Desai. I currently live in Lucknow, India. My email is priya.desai@email.com, and my contact number is 1098765432."
-"My name is Sanjay Verma. I'm based in Bhopal, India. My email is sanjay.verma@email.com, and my phone number is 9876123450."
 
-"My name is Riya Kapoor. I reside in Mumbai, India. You can reach me at riya.kapoor@email.com or by phone at 9988776655."
-"This is Aman Joshi. I'm from Nagpur, India. My email is aman.joshi@email.com, and my contact number is 8899665544."
-"I am Neha Agarwal, and I live in Noida, India. My email address is neha.agarwal@email.com, and my phone number is 7788554433."
-"Hello, I'm Rohit Mehta. I currently live in Surat, India. My email is rohit.mehta@email.com, and my contact number is 6677443322."
-"My name is Pooja Iyer. I'm based in Coimbatore, India. My email is pooja.iyer@email.com, and my phone number is 5566332211."
-"I am Tarun Gupta, and I live in Indore, India. My email address is tarun.gupta@email.com, and my phone number is 4455221100."
-"This is Ananya Das. I'm from Bhubaneswar, India. My email is ananya.das@email.com, and my contact number is 3344110099."
-"I am Mohit Bansal, and I live in Patna, India. My email address is mohit.bansal@email.com, and my phone number is 2233009988."
-"Hello, I'm Shruti Jain. I currently live in Visakhapatnam, India. My email is shruti.jain@email.com, and my contact number is 1122998877."
-"My name is Dev Mishra. I'm based in Ranchi, India. My email is dev.mishra@email.com, and my phone number is 0011887766."
+"My name is Alex Morgan. I reside in Delhi, India. You can reach me at alex.morgan@example.com or by phone at 2025550101."
+
+"This is Emily Carter. I'm from Mumbai, India. My email is emily.carter@example.com, and my contact number is 2025550102."
+
+"I am Daniel Brooks, and I live in Chennai, India. My email address is daniel.brooks@example.com, and my phone number is 2025550103."
+
+"Hello, I'm Sophia Bennett. I currently live in Hyderabad, India. My email is sophia.bennett@example.com, and my contact number is 2025550104."
+
+"My name is Oliver James. I'm based in Bengaluru, India. My email is oliver.james@example.com, and my phone number is 2025550105."
+
+"I am Ava Wilson, and I live in Coimbatore, India. My email address is ava.wilson@example.com, and my phone number is 2025550106."
+
+"This is Ethan Parker. I'm from Kochi, India. My email is ethan.parker@example.com, and my contact number is 2025550107."
+
+"I am Isabella Clark, and I live in Jaipur, India. My email address is isabella.clark@example.com, and my phone number is 2025550108."
+
+"Hello, I'm Lucas Martin. I currently live in Kolkata, India. My email is lucas.martin@example.com, and my contact number is 2025550109."
+
+"My name is Mia Anderson. I'm based in Pune, India. My email is mia.anderson@example.com, and my phone number is 2025550110."
+
+"I am Noah Thompson. I reside in Ahmedabad, India. You can reach me at noah.thompson@example.com or by phone at 2025550111."
+
+"This is Grace Mitchell. I'm from Lucknow, India. My email is grace.mitchell@example.com, and my contact number is 2025550112."
+
+"Hello, I'm Henry Scott. I currently live in Bhopal, India. My email is henry.scott@example.com, and my phone number is 2025550113."
+
+"My name is Lily Adams. I'm based in Indore, India. My email is lily.adams@example.com, and my phone number is 2025550114."
+
+"I am Jack Turner, and I live in Visakhapatnam, India. My email address is jack.turner@example.com, and my phone number is 2025550115."
+
+"This is Chloe Evans. I'm from Nagpur, India. My email is chloe.evans@example.com, and my contact number is 2025550116."
+
+"Hello, I'm Ryan Phillips. I currently live in Surat, India. My email is ryan.phillips@example.com, and my phone number is 2025550117."
+
+"My name is Ella Collins. I'm based in Chandigarh, India. My email is ella.collins@example.com, and my phone number is 2025550118."
+
+"I am Leo Edwards, and I live in Bhubaneswar, India. My email address is leo.edwards@example.com, and my phone number is 2025550119."
+
+"This is Zoe Richardson. I'm from Ranchi, India. My email is zoe.richardson@example.com, and my contact number is 2025550120."

@@ -2,11 +2,11 @@
 
 ## 📌 Project Overview
 
-A Python-based Natural Language Processing (NLP) project developed to extract structured information from unstructured text using spaCy and Regular Expressions.
+A Python-based Natural Language Processing (NLP) project developed to extract structured information from unstructured text using spaCy, Named Entity Recognition (NER), and Regular Expressions.
 
-The project identifies person names and location-related entities using Named Entity Recognition (NER), while extracting phone numbers and email addresses using Regex.
+The project identifies person names and location-related entities using spaCy's pre-trained NLP model. A Regex-based fallback is also implemented to identify names introduced through common expressions such as "My name is" and "This is". Phone numbers and email addresses are extracted using Regular Expressions.
 
-The project follows a complete information extraction workflow, starting with text input and entity recognition, followed by data organization, duplicate email validation, and storage in a MySQL database.
+The application follows an information extraction workflow that includes text processing, entity recognition, data organization, duplicate email validation, and storage in a MySQL database.
 
 A Streamlit web application provides an interactive interface for extracting information, displaying results, and retrieving previously stored records.
 
@@ -15,6 +15,7 @@ A Streamlit web application provides an interactive interface for extracting inf
 - Understand and implement Natural Language Processing techniques.
 - Extract meaningful information from unstructured text.
 - Identify person names using Named Entity Recognition.
+- Improve name extraction using Regex-based fallback patterns.
 - Extract address-related entities using spaCy.
 - Identify phone numbers and email addresses using Regular Expressions.
 - Organize extracted information into structured fields.
@@ -27,30 +28,30 @@ A Streamlit web application provides an interactive interface for extracting inf
 
 The application accepts unstructured text directly from users through the Streamlit interface.
 
-The project also includes a `data.txt` file containing sample input text for testing the extraction process.
+The project also includes a `data.txt` file containing fictional sample input records for testing the extraction process.
 
 Unlike traditional machine learning projects that require a predefined dataset, this application processes user-provided text dynamically.
 
 ### Sample Input
 
 ```text
-Anjali Sharma lives in Delhi, India.
-Her phone number is 9876501234.
-Her email address is anjali.sharma@email.com.
+My name is Grace Mitchell. I am from Lucknow, India.
+My phone number is 202-555-0101.
+My email address is grace.mitchell@example.com.
 ```
 
 ### Extracted Information
 
 | Attribute | Extracted Value |
 |---|---|
-| Name | Anjali Sharma |
-| Phone Number | 9876501234 |
-| Address | Delhi, India |
-| Email | anjali.sharma@email.com |
+| Name | Grace Mitchell |
+| Phone Number | 202-555-0101 |
+| Address | Lucknow, India |
+| Email | grace.mitchell@example.com |
 
 ### Important Entities
 
-- `Name` – Identifies person names using spaCy's PERSON entity.
+- `Name` – Identifies person names using spaCy's PERSON entity and Regex-based fallback patterns.
 - `Phone Number` – Extracts phone numbers using Regex patterns.
 - `Address` – Identifies location-related entities using GPE and FAC labels.
 - `Email` – Extracts email addresses using Regex patterns.
@@ -60,7 +61,7 @@ Her email address is anjali.sharma@email.com.
 - **Python 3.10** — Main programming language.
 - **spaCy** — Natural Language Processing and Named Entity Recognition.
 - **en_core_web_sm** — Pre-trained English language model for entity recognition.
-- **Regular Expressions (Regex)** — Pattern-based extraction of phone numbers and email addresses.
+- **Regular Expressions (Regex)** — Pattern-based extraction of names, phone numbers, and email addresses.
 - **Pandas** — Data handling and database record display.
 - **MySQL** — Relational database for storing extracted information.
 - **MySQL Connector** — Establishes connectivity between Python and MySQL.
@@ -78,7 +79,8 @@ Her email address is anjali.sharma@email.com.
 
 ### Step 2: Named Entity Recognition (NER)
 
-Implemented spaCy's `en_core_web_sm` model to identify meaningful entities from the input text.
+- Implemented spaCy's `en_core_web_sm` model to identify meaningful entities from the input text.
+- Used Named Entity Recognition to extract person names and location-related information.
 
 The following entity labels are used:
 
@@ -86,32 +88,39 @@ The following entity labels are used:
 - `GPE` – Identifies geopolitical entities such as cities and countries.
 - `FAC` – Identifies facility-related entities.
 
-### Step 3: Phone Number Extraction
+### Step 3: Regex-Based Name Extraction
+
+- Implemented Regex-based fallback logic to identify names when spaCy does not recognize them.
+- Recognizes names introduced through common expressions such as "My name is", "This is", "I am", and "I'm".
+- Uses capitalization patterns to identify likely person names.
+- Combines the fallback results with spaCy extraction results.
+
+### Step 4: Phone Number Extraction
 
 - Implemented Regular Expressions to identify phone numbers.
 - Used patterns to recognize 10-digit phone numbers and numbers containing common separators such as spaces, hyphens, and dots.
 - Stored the extracted phone numbers under the Phone Number category.
 
-### Step 4: Email Extraction
+### Step 5: Email Extraction
 
 - Used Regex patterns to identify email addresses.
 - Extracted email addresses from the input text.
 - Stored the extracted values under the Email category.
 
-### Step 5: Data Organization and Duplicate Removal
+### Step 6: Data Organization and Duplicate Removal
 
 - Organized extracted information into four structured categories: Name, Phone Number, Address, and Email.
 - Removed duplicate extracted values.
 - Used order-preserving duplicate removal to retain the original sequence of extracted entities.
 
-### Step 6: Duplicate Email Validation
+### Step 7: Duplicate Email Validation
 
 - Checked whether the extracted email already exists in the MySQL database.
 - Used a SQL `SELECT COUNT(*)` query to verify existing records.
 - Displayed a warning when a duplicate email was detected.
 - Prevented duplicate records from being inserted.
 
-### Step 7: MySQL Database Integration
+### Step 8: MySQL Database Integration
 
 - Established a connection between Python and MySQL using MySQL Connector.
 - Inserted validated extracted information into the `extracted_entities` table.
@@ -119,7 +128,7 @@ The following entity labels are used:
 - Committed successful database transactions.
 - Implemented connection and cursor handling to close database resources.
 
-### Step 8: Database Retrieval and Display
+### Step 9: Database Retrieval and Display
 
 - Retrieved stored records using SQL `SELECT` queries.
 - Used Pandas to organize the retrieved information into a DataFrame.
@@ -186,30 +195,40 @@ The application was developed using Streamlit to provide a simple and interactiv
 
 ## 📈 Testing and Results
 
-The application was tested using sample records containing different names, phone numbers, addresses, and email addresses.
-
-### Sample Database Records
-
-| ID | Name | Phone Number | Location | Email |
-|---|---|---|---|---|
-| 1 | Anjali Sharma | 9876501234 | Delhi, India | anjali.sharma@email.com |
-| 2 | Vikram Patel | 8765432109 | Ahmedabad, India | vikram.patel@email.com |
-| 3 | Sneha Reddy | 7654321098 | Hyderabad, India | sneha.reddy@email.com |
+The application was tested using separate fictional sample records containing different names, phone numbers, addresses, and email addresses.
 
 ### Testing Observations
 
-- Successfully extracted sample person names and location-related entities.
+- Successfully extracted person names and location-related entities using spaCy and Regex fallback patterns.
 - Extracted phone numbers and email addresses using Regex.
 - Organized the extracted information into structured categories.
-- Successfully inserted valid records into MySQL.
+- Successfully inserted separate sample records into MySQL.
 - Verified that existing email addresses are checked before insertion.
+- Confirmed that duplicate email entries are prevented from being inserted.
 - Retrieved stored records and displayed them in ascending ID order.
 
-**Current Testing Status:** Three sample records have been successfully inserted and retrieved during application testing.
+### Testing Summary
+
+| Test Case | Result |
+|---|---|
+| Person name extraction | Successful |
+| Regex-based name fallback | Successful |
+| Phone number extraction | Successful |
+| Email extraction | Successful |
+| Location extraction | Successful |
+| Data organization | Successful |
+| MySQL record insertion | Successful |
+| Duplicate email validation | Successful |
+| Database retrieval | Successful |
+
+**Current Testing Status:** Three separate sample records were successfully inserted and retrieved during application testing. Duplicate email validation was also tested successfully.
+
+**Note:** The application currently processes one person's information per submission. Multiple people's information entered together may be stored as combined extracted values in a single database record.
 
 ## 🔍 Key Implementation Highlights
 
 - **Named Entity Recognition:** Used spaCy to identify person names and location-related entities.
+- **Regex-Based Name Fallback:** Improved name extraction for common name-introduction patterns.
 - **Regex-Based Extraction:** Implemented pattern matching for phone numbers and email addresses.
 - **Data Structuring:** Converted unstructured text into organized entity categories.
 - **Duplicate Handling:** Removed repeated extracted values while preserving their order.
@@ -221,7 +240,7 @@ The application was tested using sample records containing different names, phon
 ## 📁 Project Structure
 
 ```text
-Structured Data Extraction for Form Automation/
+Structured-Data-Extraction-for-Form-Automation/
 │
 ├── README.md
 ├── app.py
@@ -235,7 +254,7 @@ Structured Data Extraction for Form Automation/
 |---|---|
 | `README.md` | Project overview, implementation workflow, database details, and instructions. |
 | `app.py` | Main Streamlit application containing NLP extraction, Regex processing, database validation, and retrieval operations. |
-| `data.txt` | Sample input text file for testing the information extraction process. |
+| `data.txt` | Fictional sample input text for testing the information extraction process. |
 | `requirements.txt` | List of required Python libraries. |
 
 ## ⚙️ Installation and Usage
@@ -258,7 +277,7 @@ git clone https://github.com/manognaabhagavatula-dev/My-Tech-Portfolio.git
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd "My-Tech-Portfolio/Structured Data Extraction for Form Automation"
+cd "My-Tech-Portfolio/Structured-Data-Extraction-for-Form-Automation"
 ```
 
 ### 3. Create a Conda Environment
@@ -348,7 +367,7 @@ The Structured Data Extraction for Form Automation project demonstrates how Natu
 
 By integrating spaCy, Regex, Python, Streamlit, and MySQL, the application provides an approach to automated entity extraction, validation, storage, and retrieval.
 
-The project provides practical experience in NLP implementation, text processing, database connectivity, and interactive application development.
+The project provided practical experience in NLP implementation, text processing, database connectivity, and interactive application development.
 
 ---
 
